@@ -56,7 +56,7 @@ const german: Record<string, string> = {
   "Education": "Studium",
   "October 2023 to present": "Oktober 2023 bis heute",
   "M.Eng. Water Engineering": "M.Eng. Water Engineering",
-  "Hochschule Magdeburg-Stendal, Germany · Master’s thesis completed": "Hochschule Magdeburg-Stendal, Deutschland · Masterarbeit abgeschlossen",
+  "Hochschule Magdeburg-Stendal, Germany": "Hochschule Magdeburg-Stendal, Deutschland",
   "Erasmus exchange semester": "Erasmus-Auslandssemester",
   "Universidade da Coruña, Spain": "Universidade da Coruña, Spanien",
   "July 2018 to July 2022": "Juli 2018 bis Juli 2022",
