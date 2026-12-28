@@ -1,0 +1,10 @@
+{
+  "name": "nandana-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "esbuild portfolio.tsx --bundle --platform=node --jsx=automatic --outfile=.render.cjs && node .render.cjs",
+    "start": "npm run build && python3 -m http.server 8000 --bind 127.0.0.1"
+  },
+  "dependencies": {"react":"19.3.1","react-dom":"19.3.1"},
+  "devDependencies": {"esbuild":"0.28.2"}
+}
