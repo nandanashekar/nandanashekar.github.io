@@ -12,7 +12,7 @@ Install Node.js and Python 3, then run `npm ci` and `npm start`. Open http://127
 - `style.css` controls the responsive layout and print-independent site styling.
 - `index.html` is the generated GitHub Pages entry point.
 - `Nandana-Shekar-CV.pdf` is the public CV. Replace it with a public-ready PDF under the same name.
-- `portrait.jpg` is the supplied portrait. `ehs-workplace.jpg` is the illustrative workplace photograph.
+- `portrait.jpg` is the supplied portrait. `ehs-emblem.jpg` is the selected Environment, Health and Safety emblem.
 - `locales.ts` contains German translations. The build generates `index.html` in English and `de.html` in German.
 - `package.json` and `package-lock.json` define the build and dependencies.
 

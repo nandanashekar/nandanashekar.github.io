@@ -47,7 +47,7 @@ const german: Record<string, string> = {
   "Professional profile": "Kurzprofil",
   "I bring a civil and water engineering background to environmental management. At Bosch Rexroth and ET Elastomer Technik, I helped prepare for ISO audits, maintained compliance records and validated sustainability data.": "Im Umweltmanagement verbinde ich Kenntnisse aus dem Bauingenieurwesen und der Wasserwirtschaft. Bei Bosch Rexroth und ET Elastomer Technik bereitete ich ISO-Audits mit vor, pflegte Compliance-Unterlagen und validierte Nachhaltigkeitsdaten.",
   "Career focus": "Berufliche Schwerpunkte",
-  "Industrial safety · Illustrative photograph": "Arbeitsschutz in der Industrie · Symbolbild",
+  "Environment, Health and Safety": "Umwelt, Gesundheit und Sicherheit",
   "Completed master’s thesis": "Abgeschlossene Masterarbeit",
   "Energy efficiency and environmental performance in silicone manufacturing": "Energieeffizienz und Umweltleistung in der Silikonverarbeitung",
   "I used the ISO 50001 and ISO 14001 frameworks to examine industrial energy use and environmental performance at ET Elastomer Technik.": "Bei ET Elastomer Technik untersuchte ich den industriellen Energieeinsatz und die Umweltleistung anhand der Normen ISO 50001 und ISO 14001.",
@@ -77,7 +77,7 @@ const german: Record<string, string> = {
   "Nandana Haranahally Shekar, home": "Nandana Haranahally Shekar, Startseite",
   "Main navigation": "Hauptnavigation",
   "Website language": "Sprache der Website",
-  "Safety equipment on an industrial workbench": "Schutzausrüstung auf einer Werkbank in der Industrie",
+  "EHS emblem showing a globe with a seedling, a heart held in two hands, and a hard hat with goggles": "EHS-Schaubild mit Globus und Keimling, einem Herz in zwei Händen sowie Schutzhelm und Schutzbrille",
   "EHS, Sustainability and Water Engineering": "EHS, Nachhaltigkeit und Wasserwirtschaft",
   "Experience, training and research interests in environmental management, occupational safety, industrial energy efficiency and water engineering.": "Berufserfahrung, Weiterbildungen und Forschungsinteressen in Umweltmanagement, Arbeitsschutz, industrieller Energieeffizienz und Wasserwirtschaft."
 };

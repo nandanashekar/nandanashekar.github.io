@@ -5,9 +5,9 @@
 .switch a { padding:5px 10px; font-size:13px; font-weight:650; border-radius:2px }
 .switch [aria-current=page] { background:#17364b; color:white }
 .intro .portrait { width:min(100%,315px); height:auto; max-height:none; justify-self:center; border-radius:3px }
-.ehs { margin:20px 0; border:0 }
-.ehs img { display:block; width:100%; height:clamp(170px,24vw,310px); object-fit:cover; border-radius:3px }
-.ehs figcaption { padding:6px 0; color:#4b606c }
+.ehs { margin:24px 0; padding:24px 16px 12px; background:white; border:1px solid #dce5e4; border-radius:4px }
+.ehs img { display:block; width:min(100%,360px); height:auto; margin:auto }
+.ehs figcaption { display:block; text-align:center; padding:12px 0 0; color:#4b606c }
 .languages { margin-top:36px; border-top:1px solid #526b7a; padding-top:24px }
 .languages h2 { font-size:26px }
 .languages ul { display:flex; flex-wrap:wrap; gap:12px 32px; list-style:none; padding:0 }
