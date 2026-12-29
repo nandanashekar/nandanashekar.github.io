@@ -21,19 +21,19 @@ const tracks = [
   ["Water & civil engineering", "My water engineering studies build on a civil engineering degree and construction experience in Bengaluru."]
 ];
 const skills = [
-  ["Management systems", "ISO 14001, ISO 45001, ISO 50001, audit preparation, gap analysis and document control"],
-  ["Sustainability", "CSRD and ESG data, energy efficiency, environmental performance and water scarcity"],
-  ["Reporting tools", "Enablon HSE, Microsoft Excel and Power BI"],
-  ["Engineering models", "IBER, SMS and GeoStudio"],
-  ["Collaboration", "Technical documentation, data analysis and coordination across engineering and HSE teams"]
+  ["EHS & sustainability standards", "ISO 14001, ISO 45001 and ISO 50001. CSRD reporting, ESG, OSHA standards and Lean Six Sigma methods."],
+  ["Data & technical tools", "Microsoft Excel (advanced), Power BI, Microsoft Office Suite and Enablon HSE for CSRD data validation."],
+  ["Environmental & engineering modelling", "IBER, SMS (Surface-water Modelling System) and GeoStudio."],
+  ["Core competencies", "Analytical thinking, problem-solving, data analysis, technical documentation and program development. Collaboration across disciplines and international teams."],
+  ["Audit & environmental management", "Audit support and preparation, gap analysis, document control and training materials. Energy efficiency, environmental performance and water scarcity assessment."]
 ];
 function Portfolio({lang}: {lang: Locale}){
   const t = translator(lang);
   return <>
   <a className="skip" href="#main">{t("Skip to content")}</a>
-  <header><div className="wrap bar"><a className="brand" href="#main" aria-label={t("Nandana Haranahally Shekar, home")}>NHS<span> / Portfolio</span></a><nav aria-label={t("Main navigation")}><a href="#experience">{t("Experience")}</a><a href="#research">{t("Research")}</a><a href="#contact">{t("Contact")}</a></nav><nav className="switch" aria-label={t("Website language")}><a href="./" lang="en" hrefLang="en" aria-label="English" aria-current={lang==="en"?"page":undefined}>EN</a><a href="de.html" lang="de" hrefLang="de" aria-label="Deutsch" aria-current={lang==="de"?"page":undefined}>DE</a></nav><img className="avatar" src={photo} alt={name} width="48" height="48"/></div></header>
+  <header><div className="wrap bar"><a className="brand" href="#main" aria-label={t("Nandana Haranahally Shekar, home")}>NHS<span> / Portfolio</span></a><nav aria-label={t("Main navigation")}><a href="#experience">{t("Experience")}</a><a href="#research">{t("Research")}</a><a href="#contact">{t("Contact")}</a></nav><nav className="switch" aria-label={t("Website language")}><a href="./" lang="en" hrefLang="en" aria-label="English" aria-current={lang==="en"?"page":undefined}>EN</a><a href="de.html" lang="de" hrefLang="de" aria-label="Deutsch" aria-current={lang==="de"?"page":undefined}>DE</a></nav></div></header>
   <main id="main">
-    <div className="hero"><div className="wrap intro"><div><p className="label">{t("Magdeburg, Germany")}</p><h1>Nandana<br/>Haranahally Shekar</h1><h2>{t("EHS / HSE and Sustainability Professional")}</h2><p>{t("Environmental management, occupational safety, energy efficiency and water engineering.")}</p><div className="actions"><a className="button" download href={cv}>{t("Download CV ↓")}</a><a href="#contact">{t("Contact")}</a><a href={linkedin}>LinkedIn ↗</a></div></div><figure className="ehs"><img src="ehs-emblem.jpg" width="900" height="900" alt={t("EHS emblem showing a globe with a seedling, a heart held in two hands, and a hard hat with goggles")}/><figcaption>{t("Environment, Health and Safety")}</figcaption></figure></div></div>
+    <div className="hero"><div className="wrap intro"><div><p className="label">{t("Magdeburg, Germany")}</p><h1>Nandana<br/>Haranahally Shekar</h1><h2>{t("EHS / HSE and Sustainability Professional")}</h2><p>{t("Environmental management, occupational safety, energy efficiency and water engineering.")}</p><div className="actions"><a className="button" download href={cv}>{t("Download CV ↓")}</a><a href="#contact">{t("Contact")}</a><a href={linkedin}>LinkedIn ↗</a></div></div><img className="intro-portrait" src={photo} alt={name} width="320" height="320"/></div></div>
     <div className="wrap">
       <section className="split"><h2>{t("Professional profile")}</h2><p className="lead">{t("I bring a civil and water engineering background to environmental management. At Bosch Rexroth and ET Elastomer Technik, I helped prepare for ISO audits, maintained compliance records and validated sustainability data.")}</p></section>
       <section><h2>{t("Career focus")}</h2><div className="tracks">{tracks.map(([title,desc])=><details key={title}><summary>{t(title)}</summary><p>{t(desc)}</p></details>)}</div></section>
@@ -50,5 +50,5 @@ const t = translator(lang);
 const title = name+" | "+t("EHS, Sustainability and Water Engineering");
 const description = t("Experience, training and research interests in environmental management, occupational safety, industrial energy efficiency and water engineering.");
 const page = lang==="en" ? "index.html" : "de.html";
-writeFileSync(page,"<!doctype html>"+renderToStaticMarkup(<html lang={lang}><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="alternate" hrefLang="en" href="https://nandanashekar.github.io/"/><link rel="alternate" hrefLang="de" href="https://nandanashekar.github.io/de.html"/><title>{title}</title><meta name="description" content={description}/><meta property="og:type" content="website"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={"https://nandanashekar.github.io/"+(lang==="de"?"de.html":"")}/><link rel="stylesheet" href="style.css?v=header-avatar"/></head><body><Portfolio lang={lang}/></body></html>));
+writeFileSync(page,"<!doctype html>"+renderToStaticMarkup(<html lang={lang}><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="alternate" hrefLang="en" href="https://nandanashekar.github.io/"/><link rel="alternate" hrefLang="de" href="https://nandanashekar.github.io/de.html"/><title>{title}</title><meta name="description" content={description}/><meta property="og:type" content="website"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={"https://nandanashekar.github.io/"+(lang==="de"?"de.html":"")}/><link rel="stylesheet" href="style.css?v=portrait-crop"/></head><body><Portfolio lang={lang}/></body></html>));
 }
