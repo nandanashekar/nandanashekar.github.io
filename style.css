@@ -23,3 +23,6 @@
 @media (max-width:760px) {
   .intro-portrait { width:min(50vw,180px); order:-1; justify-self:end }
 }
+
+.thesis h3 { font-size:22px; line-height:1.3 }
+.thesis ul { padding-left:20px; margin-bottom:14px }
